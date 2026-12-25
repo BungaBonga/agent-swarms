@@ -1,0 +1,19 @@
+{
+  "id": "c-d8f4e17c",
+  "board_id": "board-n-6eb54876",
+  "column_id": "running",
+  "title": "E2. Четыре раунда до первого решения",
+  "description": "Проверить, увеличит ли накопление исходных голосов долю верных единогласных решений без существенного роста числа ошибок.",
+  "tags": [
+    "autoresearch"
+  ],
+  "depends_on": [
+    "c-75045144"
+  ],
+  "linked_node_id": null,
+  "created_at": "2026-12-25T09:24:21Z",
+  "updated_at": "2026-12-25T09:24:21Z",
+  "pinned": false,
+  "favorite": false,
+  "owner_node_id": "n-6eb54876"
+}
