@@ -1,0 +1,185 @@
+{
+  "run_id": "4a7c190ad9b79b12_20261225T092453",
+  "query_hash": "4a7c190ad9b79b12",
+  "question": "Если все агенты одинаково точны, но часть из них копирует один источник, как при фиксированном числе сообщений увеличить вероятность верного единогласия к сроку?",
+  "created_at": "2026-12-25T09:24:53Z",
+  "count": 8,
+  "path": "literature/4a7c190ad9b79b12_20261225T092453",
+  "status": "ready",
+  "cluster_backend": "Codex · offline RIS",
+  "project_id": "agent-swarms",
+  "clusters": [
+    {
+      "key": "contacts",
+      "label": "Связи и локальное голосование",
+      "answer": "Состав соседей влияет на скорость согласования. Для E1 нужно удерживать число контактов постоянным.",
+      "rationale": "В этих работах меняются связи между участниками или правила обработки чужих ответов.",
+      "paper_titles": [
+        "Dynamics of Majority Rule in Two-State Interacting Spin Systems",
+        "When less is more: Robot swarms adapt better to changes with constrained communication",
+        "Speed-accuracy trade-offs in best-of-n collective decision making through heterogeneous mean-field modeling"
+      ]
+    },
+    {
+      "key": "dependence",
+      "label": "Общие сигналы и отбор решений",
+      "answer": "Отдельно измеряем эффект ошибочного общего сигнала и долю испытаний без ответа.",
+      "rationale": "Обе работы показывают, почему одной средней точности недостаточно для оценки коллективного выбора.",
+      "paper_titles": [
+        "Decision accuracy in complex environments is often maximized by small group sizes",
+        "The wisdom of stalemates: consensus and clustering as filtering mechanisms for improving collective accuracy"
+      ]
+    },
+    {
+      "key": "debate",
+      "label": "Дебаты языковых моделей",
+      "answer": "При переносе результатов на языковые модели понадобится независимое голосование при том же бюджете.",
+      "rationale": "Агенты обмениваются текстовыми аргументами. В этой группе особенно важны ошибки, возникающие уже в ходе обсуждения.",
+      "paper_titles": [
+        "Improving Factuality and Reasoning in Language Models through Multiagent Debate",
+        "Should we be going MAD? A Look at Multi-Agent Debate Strategies for LLMs",
+        "CONSENSAGENT: Towards Efficient and Effective Consensus in Multi-Agent LLM Interactions Through Sycophancy Mitigation"
+      ]
+    }
+  ],
+  "papers": [
+    {
+      "title": "Dynamics of Majority Rule in Two-State Interacting Spin Systems",
+      "authors": "P. L. Krapivsky, S. Redner",
+      "year": 2003,
+      "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.90.238701",
+      "doi": "10.1103/PhysRevLett.90.238701",
+      "cluster_key": "contacts",
+      "cluster_label": "Связи и локальное голосование",
+      "tldr": "Время до согласия по правилу большинства по-разному зависит от размера группы при случайных и локальных контактах. Это мотивирует замену неподвижного кольца случайными перестановками в E1.",
+      "query_answer": "Время до согласия по правилу большинства по-разному зависит от размера группы при случайных и локальных контактах. Это мотивирует замену неподвижного кольца случайными перестановками в E1. В исходной модели выбранная группа обновляется целиком. В E1 каждый агент синхронно меняет только свой бит.",
+      "quotes": [
+        {
+          "text": "On finite-dimensional lattices, where a group is a contiguous cluster, the consensus time fluctuates strongly",
+          "why": "Время до согласия по правилу большинства по-разному зависит от размера группы при случайных и локальных контактах. Это мотивирует замену неподвижного кольца случайными перестановками в E1."
+        }
+      ]
+    },
+    {
+      "title": "Decision accuracy in complex environments is often maximized by small group sizes",
+      "authors": "Albert B. Kao, Iain D. Couzin",
+      "year": 2014,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4043084/",
+      "doi": "10.1098/rspb.2013.3305",
+      "cluster_key": "dependence",
+      "cluster_label": "Общие сигналы и отбор решений",
+      "tldr": "Общий источник может определять итог большинства, даже когда его использует меньшинство. В E1–E3 нужно отдельно оценивать случаи верного и неверного общего сигнала.",
+      "query_answer": "Общий источник может определять итог большинства, даже когда его использует меньшинство. В E1–E3 нужно отдельно оценивать случаи верного и неверного общего сигнала. Авторы рассматривают агрегацию голосов большинством. Достижение единогласия за заданное число раундов требует дополнительной проверки.",
+      "quotes": [
+        {
+          "text": "a finite, and often small, group size maximizes decision accuracy",
+          "why": "Общий источник может определять итог большинства, даже когда его использует меньшинство. В E1–E3 нужно отдельно оценивать случаи верного и неверного общего сигнала."
+        }
+      ]
+    },
+    {
+      "title": "The wisdom of stalemates: consensus and clustering as filtering mechanisms for improving collective accuracy",
+      "authors": "Claudia Winklmayr, Albert B. Kao, Joseph B. Bak-Coleman, Pawel Romanczuk",
+      "year": 2020,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7735266/",
+      "doi": "10.1098/rspb.2020.1802",
+      "cluster_key": "dependence",
+      "cluster_label": "Общие сигналы и отбор решений",
+      "tldr": "Разногласия способны отсеять часть потенциальных ошибок. В проекте это обосновывает разделение верного согласия, ошибочного согласия и отсутствия ответа.",
+      "query_answer": "Разногласия способны отсеять часть потенциальных ошибок. В проекте это обосновывает разделение верного согласия, ошибочного согласия и отсутствия ответа. Повышение точности среди принятых решений не гарантирует роста доли верных решений среди всех запусков.",
+      "quotes": [
+        {
+          "text": "stalemates improve collective accuracy by selectively filtering out incorrect decisions",
+          "why": "Разногласия способны отсеять часть потенциальных ошибок. В проекте это обосновывает разделение верного согласия, ошибочного согласия и отсутствия ответа."
+        }
+      ]
+    },
+    {
+      "title": "When less is more: Robot swarms adapt better to changes with constrained communication",
+      "authors": "Mohamed S. Talamali, Arindam Saha, James A. R. Marshall, Andreagiovanni Reina",
+      "year": 2021,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34321345/",
+      "doi": "10.1126/scirobotics.abf1416",
+      "cluster_key": "contacts",
+      "cluster_label": "Связи и локальное голосование",
+      "tldr": "В опытах с роботами Kilobot сокращение дальности связи помогало рою приспособиться к изменениям среды. Это основание фиксировать число соседей при сравнении схем связи.",
+      "query_answer": "В опытах с роботами Kilobot сокращение дальности связи помогало рою приспособиться к изменениям среды. Это основание фиксировать число соседей при сравнении схем связи. Условия исследования включают изменяющуюся среду и получение новых наблюдений. Здесь сигналы поступают только в начале.",
+      "quotes": [
+        {
+          "text": "adaptation is better achieved if the robots have a shorter rather than longer communication range",
+          "why": "В опытах с роботами Kilobot сокращение дальности связи помогало рою приспособиться к изменениям среды. Это основание фиксировать число соседей при сравнении схем связи."
+        }
+      ]
+    },
+    {
+      "title": "Speed-accuracy trade-offs in best-of-n collective decision making through heterogeneous mean-field modeling",
+      "authors": "Andreagiovanni Reina, Thierry Njougouo, Elio Tuci, Timoteo Carletti",
+      "year": 2024,
+      "url": "https://journals.aps.org/pre/abstract/10.1103/PhysRevE.109.054307",
+      "doi": "10.1103/PhysRevE.109.054307",
+      "cluster_key": "contacts",
+      "cluster_label": "Связи и локальное голосование",
+      "tldr": "Скорость и точность коллективного выбора зависят от структуры связей и обработки голосов. В E1 меняются контакты, в E2 меняется порядок обработки сигналов.",
+      "query_answer": "Скорость и точность коллективного выбора зависят от структуры связей и обработки голосов. В E1 меняются контакты, в E2 меняется порядок обработки сигналов. Результаты модели среднего поля с неоднородной связностью не дают численной оценки для синхронного кольца из 51 агента.",
+      "quotes": [
+        {
+          "text": "a speed-accuracy trade-off regulated by the cognitive effort of individuals",
+          "why": "Скорость и точность коллективного выбора зависят от структуры связей и обработки голосов. В E1 меняются контакты, в E2 меняется порядок обработки сигналов."
+        }
+      ]
+    },
+    {
+      "title": "Improving Factuality and Reasoning in Language Models through Multiagent Debate",
+      "authors": "Yilun Du, Shuang Li, Antonio Torralba, Joshua B. Tenenbaum, Igor Mordatch",
+      "year": 2024,
+      "url": "https://proceedings.mlr.press/v235/du24e.html",
+      "doi": "",
+      "cluster_key": "debate",
+      "cluster_label": "Дебаты языковых моделей",
+      "tldr": "Обмен ответами и аргументами между экземплярами языковых моделей улучшал результаты на ряде задач рассуждения и проверки фактов.",
+      "query_answer": "Обмен ответами и аргументами между экземплярами языковых моделей улучшал результаты на ряде задач рассуждения и проверки фактов. Текстовые объяснения могут содержать дополнительные сведения. В нашем опыте сообщение содержит один бит.",
+      "quotes": [
+        {
+          "text": "multiple language model instances propose and debate their individual responses",
+          "why": "Обмен ответами и аргументами между экземплярами языковых моделей улучшал результаты на ряде задач рассуждения и проверки фактов."
+        }
+      ]
+    },
+    {
+      "title": "Should we be going MAD? A Look at Multi-Agent Debate Strategies for LLMs",
+      "authors": "Andries Petrus Smit, Nathan Grinsztajn, Paul Duckworth, Thomas D. Barrett, Arnu Pretorius",
+      "year": 2024,
+      "url": "https://proceedings.mlr.press/v235/smit24a.html",
+      "doi": "",
+      "cluster_key": "debate",
+      "cluster_label": "Дебаты языковых моделей",
+      "tldr": "При сравнении с независимыми попытками преимущество дебатов зависело от настройки протокола. Для переноса на языковые модели нужен контроль с сопоставимой стоимостью.",
+      "query_answer": "При сравнении с независимыми попытками преимущество дебатов зависело от настройки протокола. Для переноса на языковые модели нужен контроль с сопоставимой стоимостью. Исследованные конфигурации языковых моделей не позволяют оценить вероятность единогласия бинарного роя.",
+      "quotes": [
+        {
+          "text": "do not reliably outperform other proposed prompting strategies",
+          "why": "При сравнении с независимыми попытками преимущество дебатов зависело от настройки протокола. Для переноса на языковые модели нужен контроль с сопоставимой стоимостью."
+        }
+      ]
+    },
+    {
+      "title": "CONSENSAGENT: Towards Efficient and Effective Consensus in Multi-Agent LLM Interactions Through Sycophancy Mitigation",
+      "authors": "Priya Pitre, Naren Ramakrishnan, Xuan Wang",
+      "year": 2025,
+      "url": "https://aclanthology.org/2025.findings-acl.1141/",
+      "doi": "10.18653/v1/2025.findings-acl.1141",
+      "cluster_key": "debate",
+      "cluster_label": "Дебаты языковых моделей",
+      "tldr": "Показан риск согласия с чужой ошибкой в ходе дебатов. Авторы предложили динамически уточнять инструкции участникам.",
+      "query_answer": "Показан риск согласия с чужой ошибкой в ходе дебатов. Авторы предложили динамически уточнять инструкции участникам. Риск поддакивания в разговоре отличается от зависимости исходных ошибок ещё до начала обмена сообщениями.",
+      "quotes": [
+        {
+          "text": "agents reinforce each other’s responses instead of critically engaging with the debate",
+          "why": "Показан риск согласия с чужой ошибкой в ходе дебатов. Авторы предложили динамически уточнять инструкции участникам."
+        }
+      ]
+    }
+  ],
+  "report_markdown_path": "report.md",
+  "related_work_path": "related_work.md"
+}

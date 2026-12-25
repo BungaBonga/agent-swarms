@@ -1,0 +1,127 @@
+[
+  {
+    "key": "krapivsky2003",
+    "title": "Dynamics of Majority Rule in Two-State Interacting Spin Systems",
+    "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.90.238701",
+    "authors": [
+      "P. L. Krapivsky",
+      "S. Redner"
+    ],
+    "year": 2003,
+    "summary": "Время до согласия по правилу большинства по-разному зависит от размера группы при случайных и локальных контактах. Это мотивирует замену неподвижного кольца случайными перестановками в E1.",
+    "limitation": "В исходной модели выбранная группа обновляется целиком. В E1 каждый агент синхронно меняет только свой бит.",
+    "cluster": "Связи и локальное голосование",
+    "doi": "10.1103/PhysRevLett.90.238701"
+  },
+  {
+    "key": "kao2014",
+    "title": "Decision accuracy in complex environments is often maximized by small group sizes",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4043084/",
+    "authors": [
+      "Albert B. Kao",
+      "Iain D. Couzin"
+    ],
+    "year": 2014,
+    "summary": "Общий источник может определять итог большинства, даже когда его использует меньшинство. В E1–E3 нужно отдельно оценивать случаи верного и неверного общего сигнала.",
+    "limitation": "Авторы рассматривают агрегацию голосов большинством. Достижение единогласия за заданное число раундов требует дополнительной проверки.",
+    "cluster": "Общие сигналы и отбор решений",
+    "doi": "10.1098/rspb.2013.3305"
+  },
+  {
+    "key": "winklmayr2020",
+    "title": "The wisdom of stalemates: consensus and clustering as filtering mechanisms for improving collective accuracy",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7735266/",
+    "authors": [
+      "Claudia Winklmayr",
+      "Albert B. Kao",
+      "Joseph B. Bak-Coleman",
+      "Pawel Romanczuk"
+    ],
+    "year": 2020,
+    "summary": "Разногласия способны отсеять часть потенциальных ошибок. В проекте это обосновывает разделение верного согласия, ошибочного согласия и отсутствия ответа.",
+    "limitation": "Повышение точности среди принятых решений не гарантирует роста доли верных решений среди всех запусков.",
+    "cluster": "Общие сигналы и отбор решений",
+    "doi": "10.1098/rspb.2020.1802"
+  },
+  {
+    "key": "talamali2021",
+    "title": "When less is more: Robot swarms adapt better to changes with constrained communication",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34321345/",
+    "authors": [
+      "Mohamed S. Talamali",
+      "Arindam Saha",
+      "James A. R. Marshall",
+      "Andreagiovanni Reina"
+    ],
+    "year": 2021,
+    "summary": "В опытах с роботами Kilobot сокращение дальности связи помогало рою приспособиться к изменениям среды. Это основание фиксировать число соседей при сравнении схем связи.",
+    "limitation": "Условия исследования включают изменяющуюся среду и получение новых наблюдений. Здесь сигналы поступают только в начале.",
+    "cluster": "Связи и локальное голосование",
+    "doi": "10.1126/scirobotics.abf1416"
+  },
+  {
+    "key": "reina2024",
+    "title": "Speed-accuracy trade-offs in best-of-n collective decision making through heterogeneous mean-field modeling",
+    "url": "https://journals.aps.org/pre/abstract/10.1103/PhysRevE.109.054307",
+    "authors": [
+      "Andreagiovanni Reina",
+      "Thierry Njougouo",
+      "Elio Tuci",
+      "Timoteo Carletti"
+    ],
+    "year": 2024,
+    "summary": "Скорость и точность коллективного выбора зависят от структуры связей и обработки голосов. В E1 меняются контакты, в E2 меняется порядок обработки сигналов.",
+    "limitation": "Результаты модели среднего поля с неоднородной связностью не дают численной оценки для синхронного кольца из 51 агента.",
+    "cluster": "Связи и локальное голосование",
+    "doi": "10.1103/PhysRevE.109.054307"
+  },
+  {
+    "key": "du2024",
+    "title": "Improving Factuality and Reasoning in Language Models through Multiagent Debate",
+    "url": "https://proceedings.mlr.press/v235/du24e.html",
+    "authors": [
+      "Yilun Du",
+      "Shuang Li",
+      "Antonio Torralba",
+      "Joshua B. Tenenbaum",
+      "Igor Mordatch"
+    ],
+    "year": 2024,
+    "summary": "Обмен ответами и аргументами между экземплярами языковых моделей улучшал результаты на ряде задач рассуждения и проверки фактов.",
+    "limitation": "Текстовые объяснения могут содержать дополнительные сведения. В нашем опыте сообщение содержит один бит.",
+    "cluster": "Дебаты языковых моделей",
+    "doi": ""
+  },
+  {
+    "key": "smit2024",
+    "title": "Should we be going MAD? A Look at Multi-Agent Debate Strategies for LLMs",
+    "url": "https://proceedings.mlr.press/v235/smit24a.html",
+    "authors": [
+      "Andries Petrus Smit",
+      "Nathan Grinsztajn",
+      "Paul Duckworth",
+      "Thomas D. Barrett",
+      "Arnu Pretorius"
+    ],
+    "year": 2024,
+    "summary": "При сравнении с независимыми попытками преимущество дебатов зависело от настройки протокола. Для переноса на языковые модели нужен контроль с сопоставимой стоимостью.",
+    "limitation": "Исследованные конфигурации языковых моделей не позволяют оценить вероятность единогласия бинарного роя.",
+    "cluster": "Дебаты языковых моделей",
+    "doi": ""
+  },
+  {
+    "key": "consensagent2025",
+    "title": "CONSENSAGENT: Towards Efficient and Effective Consensus in Multi-Agent LLM Interactions Through Sycophancy Mitigation",
+    "url": "https://aclanthology.org/2025.findings-acl.1141/",
+    "authors": [
+      "Priya Pitre",
+      "Naren Ramakrishnan",
+      "Xuan Wang"
+    ],
+    "year": 2025,
+    "summary": "Показан риск согласия с чужой ошибкой в ходе дебатов. Авторы предложили динамически уточнять инструкции участникам.",
+    "limitation": "Риск поддакивания в разговоре отличается от зависимости исходных ошибок ещё до начала обмена сообщениями.",
+    "cluster": "Дебаты языковых моделей",
+    "doi": "10.18653/v1/2025.findings-acl.1141"
+  }
+]

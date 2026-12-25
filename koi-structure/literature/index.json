@@ -1,0 +1,13 @@
+[
+  {
+    "run_id": "4a7c190ad9b79b12_20261225T092453",
+    "query_hash": "4a7c190ad9b79b12",
+    "question": "Если все агенты одинаково точны, но часть из них копирует один источник, как при фиксированном числе сообщений увеличить вероятность верного единогласия к сроку?",
+    "created_at": "2026-12-25T09:24:53Z",
+    "count": 8,
+    "path": "literature/4a7c190ad9b79b12_20261225T092453",
+    "status": "ready",
+    "cluster_backend": "Codex · offline RIS",
+    "report_markdown": "literature/4a7c190ad9b79b12_20261225T092453/report.md"
+  }
+]

@@ -1,0 +1,66 @@
+{
+  "run_id": "4a7c190ad9b79b12_20261225T092453",
+  "query_hash": "4a7c190ad9b79b12",
+  "question": "Если все агенты одинаково точны, но часть из них копирует один источник, как при фиксированном числе сообщений увеличить вероятность верного единогласия к сроку?",
+  "created_at": "2026-12-25T09:24:53Z",
+  "status": "staged",
+  "count": 8,
+  "papers": [
+    {
+      "title": "Dynamics of Majority Rule in Two-State Interacting Spin Systems",
+      "url": "https://doi.org/10.1103/PhysRevLett.90.238701",
+      "authors": "P. L. Krapivsky, S. Redner",
+      "year": 2003,
+      "abstract": ""
+    },
+    {
+      "title": "Decision accuracy in complex environments is often maximized by small group sizes",
+      "url": "https://doi.org/10.1098/rspb.2013.3305",
+      "authors": "Albert B. Kao, Iain D. Couzin",
+      "year": 2014,
+      "abstract": ""
+    },
+    {
+      "title": "The wisdom of stalemates: consensus and clustering as filtering mechanisms for improving collective accuracy",
+      "url": "https://doi.org/10.1098/rspb.2020.1802",
+      "authors": "Claudia Winklmayr, Albert B. Kao, Joseph B. Bak-Coleman, Pawel Romanczuk",
+      "year": 2020,
+      "abstract": ""
+    },
+    {
+      "title": "When less is more: Robot swarms adapt better to changes with constrained communication",
+      "url": "https://doi.org/10.1126/scirobotics.abf1416",
+      "authors": "Mohamed S. Talamali, Arindam Saha, James A. R. Marshall, Andreagiovanni Reina",
+      "year": 2021,
+      "abstract": ""
+    },
+    {
+      "title": "Speed-accuracy trade-offs in best-of-n collective decision making through heterogeneous mean-field modeling",
+      "url": "https://doi.org/10.1103/PhysRevE.109.054307",
+      "authors": "Andreagiovanni Reina, Thierry Njougouo, Elio Tuci, Timoteo Carletti",
+      "year": 2024,
+      "abstract": ""
+    },
+    {
+      "title": "Improving Factuality and Reasoning in Language Models through Multiagent Debate",
+      "url": "https://proceedings.mlr.press/v235/du24e.html",
+      "authors": "Yilun Du, Shuang Li, Antonio Torralba, Joshua B. Tenenbaum, Igor Mordatch",
+      "year": 2024,
+      "abstract": ""
+    },
+    {
+      "title": "Should we be going MAD? A Look at Multi-Agent Debate Strategies for LLMs",
+      "url": "https://proceedings.mlr.press/v235/smit24a.html",
+      "authors": "Andries Petrus Smit, Nathan Grinsztajn, Paul Duckworth, Thomas D. Barrett, Arnu Pretorius",
+      "year": 2024,
+      "abstract": ""
+    },
+    {
+      "title": "CONSENSAGENT: Towards Efficient and Effective Consensus in Multi-Agent LLM Interactions Through Sycophancy Mitigation",
+      "url": "https://doi.org/10.18653/v1/2025.findings-acl.1141",
+      "authors": "Priya Pitre, Naren Ramakrishnan, Xuan Wang",
+      "year": 2025,
+      "abstract": ""
+    }
+  ]
+}
