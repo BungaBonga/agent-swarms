@@ -1,0 +1,17 @@
+{
+  "id": "c-2d0f146f",
+  "board_id": "board-n-4d9a8034",
+  "column_id": "backlog",
+  "title": "E5. Разнести копии общего сигнала",
+  "description": "Проверить, повышает ли чередование источников долю верных решений без замены наблюдений жребием.",
+  "tags": [
+    "proposal"
+  ],
+  "depends_on": [],
+  "linked_node_id": null,
+  "created_at": null,
+  "updated_at": null,
+  "pinned": false,
+  "favorite": false,
+  "owner_node_id": "n-4d9a8034"
+}

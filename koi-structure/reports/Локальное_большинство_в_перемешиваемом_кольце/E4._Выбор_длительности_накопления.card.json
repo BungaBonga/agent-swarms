@@ -1,0 +1,19 @@
+{
+  "id": "c-64fd86f3",
+  "board_id": "board-n-6eb54876",
+  "column_id": "backlog",
+  "title": "E4. Выбор длительности накопления",
+  "description": "Проверить, поможет ли более короткая фаза накопления сохранить пользу ранних голосов и оставить больше времени на согласование.",
+  "tags": [
+    "proposal"
+  ],
+  "depends_on": [
+    "c-d8f4e17c"
+  ],
+  "linked_node_id": null,
+  "created_at": null,
+  "updated_at": null,
+  "pinned": false,
+  "favorite": false,
+  "owner_node_id": "n-6eb54876"
+}
