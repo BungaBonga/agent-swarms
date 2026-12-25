@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="970" height="680" viewBox="0 0 970 680" role="img" aria-labelledby="title description">
+<title id="title">Доля верных единогласных решений к концу 16-го раунда</title>
+<desc id="description">Для каждого протокола показано пять вероятностей использования общего сигнала. Выделен основной сценарий с α = 0,25. Числа даны в процентах от всех испытаний.</desc>
+<rect width="970" height="680" rx="12" fill="#fff"/>
+<g font-family="Arial, Liberation Sans, sans-serif">
+<text x="32" y="44" font-size="29" fill="#172c40" text-anchor="start" font-weight="700">Доля испытаний с верным единогласием, %</text>
+<text x="32" y="76" font-size="18" fill="#466076" text-anchor="start" font-weight="400">51 агент, 16 раундов, 1 632 сообщения на запуск. На каждую точку приходится 30 000 испытаний.</text>
+<rect x="399" y="99" width="112" height="514" rx="8" fill="#eaf3fc"/>
+<text x="32" y="127" font-size="18" fill="#466076" text-anchor="start" font-weight="700">Протокол</text>
+<text x="250" y="127" font-size="20" fill="#466076" text-anchor="end" font-weight="700">α</text>
+<text x="305" y="127" font-size="19" fill="#172c40" text-anchor="middle" font-weight="700">0,00</text>
+<text x="455" y="127" font-size="19" fill="#174e7c" text-anchor="middle" font-weight="700">0,25</text>
+<text x="605" y="127" font-size="19" fill="#172c40" text-anchor="middle" font-weight="700">0,50</text>
+<text x="755" y="127" font-size="19" fill="#172c40" text-anchor="middle" font-weight="700">0,75</text>
+<text x="905" y="127" font-size="19" fill="#172c40" text-anchor="middle" font-weight="700">1,00</text>
+<path d="M32 141H938" stroke="#beccda" stroke-width="1.5"/>
+<text x="32" y="201" font-size="23" fill="#485b70" text-anchor="start" font-weight="700">static</text>
+<text x="32" y="226" font-size="16" fill="#466076" text-anchor="start" font-weight="400">Постоянные соседи</text>
+<text x="257" y="249" font-size="15" fill="#466076" text-anchor="end" font-weight="400">0</text>
+<path d="M273 244H936" stroke="#cbd7e1" stroke-dasharray="2000 4"/>
+<text x="257" y="174" font-size="15" fill="#466076" text-anchor="end" font-weight="400">100</text>
+<path d="M273 169H936" stroke="#cbd7e1" stroke-dasharray="4 4"/>
+<polyline points="305,243.93 455,243.06 605,236.49 755,216.05 905,199.01" fill="none" stroke="#485b70" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="305" cy="243.93" r="5.6" fill="#485b70" stroke="#fff" stroke-width="2"/>
+<text x="305" y="231.93" font-size="18" fill="#485b70" text-anchor="middle" font-weight="700">0,09</text>
+<circle cx="455" cy="243.06" r="5.6" fill="#485b70" stroke="#fff" stroke-width="2"/>
+<text x="455" y="231.06" font-size="18" fill="#485b70" text-anchor="middle" font-weight="700">1,25</text>
+<circle cx="605" cy="236.49" r="5.6" fill="#485b70" stroke="#fff" stroke-width="2"/>
+<text x="605" y="224.49" font-size="18" fill="#485b70" text-anchor="middle" font-weight="700">10,02</text>
+<circle cx="755" cy="216.05" r="5.6" fill="#485b70" stroke="#fff" stroke-width="2"/>
+<text x="755" y="204.05" font-size="18" fill="#485b70" text-anchor="middle" font-weight="700">37,27</text>
+<circle cx="905" cy="199.01" r="5.6" fill="#485b70" stroke="#fff" stroke-width="2"/>
+<text x="905" y="187.01" font-size="18" fill="#485b70" text-anchor="middle" font-weight="700">59,99</text>
+<text x="32" y="318" font-size="23" fill="#1758ac" text-anchor="start" font-weight="700">shuffle</text>
+<text x="32" y="343" font-size="16" fill="#466076" text-anchor="start" font-weight="400">Смена соседей</text>
+<text x="257" y="366" font-size="15" fill="#466076" text-anchor="end" font-weight="400">0</text>
+<path d="M273 361H936" stroke="#cbd7e1" stroke-dasharray="2000 4"/>
+<text x="257" y="291" font-size="15" fill="#466076" text-anchor="end" font-weight="400">100</text>
+<path d="M273 286H936" stroke="#cbd7e1" stroke-dasharray="4 4"/>
+<polyline points="305,293.06 455,308.63 605,315.92 755,316.01 905,316.01" fill="none" stroke="#1758ac" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="305" cy="293.06" r="5.6" fill="#1758ac" stroke="#fff" stroke-width="2"/>
+<text x="305" y="281.06" font-size="18" fill="#1758ac" text-anchor="middle" font-weight="700">90,59</text>
+<circle cx="455" cy="308.63" r="5.6" fill="#1758ac" stroke="#fff" stroke-width="2"/>
+<rect x="428" y="280.63" width="54" height="19" fill="#eaf3fc"/>
+<text x="455" y="296.63" font-size="18" fill="#1758ac" text-anchor="middle" font-weight="700">69,82</text>
+<circle cx="605" cy="315.92" r="5.6" fill="#1758ac" stroke="#fff" stroke-width="2"/>
+<text x="605" y="303.92" font-size="18" fill="#1758ac" text-anchor="middle" font-weight="700">60,11</text>
+<circle cx="755" cy="316.01" r="5.6" fill="#1758ac" stroke="#fff" stroke-width="2"/>
+<text x="755" y="304.01" font-size="18" fill="#1758ac" text-anchor="middle" font-weight="700">59,99</text>
+<circle cx="905" cy="316.01" r="5.6" fill="#1758ac" stroke="#fff" stroke-width="2"/>
+<text x="905" y="304.01" font-size="18" fill="#1758ac" text-anchor="middle" font-weight="700">59,99</text>
+<text x="32" y="435" font-size="23" fill="#ae490e" text-anchor="start" font-weight="700">pool</text>
+<text x="32" y="460" font-size="16" fill="#466076" text-anchor="start" font-weight="400">Накопление голосов</text>
+<text x="257" y="483" font-size="15" fill="#466076" text-anchor="end" font-weight="400">0</text>
+<path d="M273 478H936" stroke="#cbd7e1" stroke-dasharray="2000 4"/>
+<text x="257" y="408" font-size="15" fill="#466076" text-anchor="end" font-weight="400">100</text>
+<path d="M273 403H936" stroke="#cbd7e1" stroke-dasharray="4 4"/>
+<polyline points="305,409.49 455,426.23 605,432.95 755,433.01 905,433.01" fill="none" stroke="#ae490e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="305" cy="409.49" r="5.6" fill="#ae490e" stroke="#fff" stroke-width="2"/>
+<text x="305" y="397.49" font-size="18" fill="#ae490e" text-anchor="middle" font-weight="700">91,35</text>
+<circle cx="455" cy="426.23" r="5.6" fill="#ae490e" stroke="#fff" stroke-width="2"/>
+<rect x="428" y="398.23" width="54" height="19" fill="#eaf3fc"/>
+<text x="455" y="414.23" font-size="18" fill="#ae490e" text-anchor="middle" font-weight="700">69,02</text>
+<circle cx="605" cy="432.95" r="5.6" fill="#ae490e" stroke="#fff" stroke-width="2"/>
+<text x="605" y="420.95" font-size="18" fill="#ae490e" text-anchor="middle" font-weight="700">60,07</text>
+<circle cx="755" cy="433.01" r="5.6" fill="#ae490e" stroke="#fff" stroke-width="2"/>
+<text x="755" y="421.01" font-size="18" fill="#ae490e" text-anchor="middle" font-weight="700">59,99</text>
+<circle cx="905" cy="433.01" r="5.6" fill="#ae490e" stroke="#fff" stroke-width="2"/>
+<text x="905" y="421.01" font-size="18" fill="#ae490e" text-anchor="middle" font-weight="700">59,99</text>
+<text x="32" y="552" font-size="23" fill="#007464" text-anchor="start" font-weight="700">mask</text>
+<text x="32" y="577" font-size="16" fill="#466076" text-anchor="start" font-weight="400">Замена общего сигнала</text>
+<text x="257" y="600" font-size="15" fill="#466076" text-anchor="end" font-weight="400">0</text>
+<path d="M273 595H936" stroke="#cbd7e1" stroke-dasharray="2000 4"/>
+<text x="257" y="525" font-size="15" fill="#466076" text-anchor="end" font-weight="400">100</text>
+<path d="M273 520H936" stroke="#cbd7e1" stroke-dasharray="4 4"/>
+<polyline points="305,526.49 455,531.8 605,539.21 755,547.98 905,558.23" fill="none" stroke="#007464" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="305" cy="526.49" r="5.6" fill="#007464" stroke="#fff" stroke-width="2"/>
+<text x="305" y="514.49" font-size="18" fill="#007464" text-anchor="middle" font-weight="700">91,35</text>
+<circle cx="455" cy="531.8" r="5.6" fill="#007464" stroke="#fff" stroke-width="2"/>
+<rect x="428" y="503.8" width="54" height="19" fill="#eaf3fc"/>
+<text x="455" y="519.8" font-size="18" fill="#007464" text-anchor="middle" font-weight="700">84,27</text>
+<circle cx="605" cy="539.21" r="5.6" fill="#007464" stroke="#fff" stroke-width="2"/>
+<rect x="578" y="511.21" width="54" height="19" fill="#fff"/>
+<text x="605" y="527.21" font-size="18" fill="#007464" text-anchor="middle" font-weight="700">74,39</text>
+<circle cx="755" cy="547.98" r="5.6" fill="#007464" stroke="#fff" stroke-width="2"/>
+<text x="755" y="535.98" font-size="18" fill="#007464" text-anchor="middle" font-weight="700">62,70</text>
+<circle cx="905" cy="558.23" r="5.6" fill="#007464" stroke="#fff" stroke-width="2"/>
+<text x="905" y="546.23" font-size="18" fill="#007464" text-anchor="middle" font-weight="700">49,03</text>
+<text x="32" y="649" font-size="18" fill="#466076" text-anchor="start" font-weight="400">α — вероятность того, что агент использует общий сигнал.</text>
+<text x="938" y="649" font-size="18" fill="#174e7c" text-anchor="end" font-weight="700">Основной сценарий  α = 0,25</text>
+</g></svg>
