@@ -27,4 +27,4 @@
 
 ## Формат проекта
 
-Использованы локальный Python API и CLI [ResearcherOS](https://github.com/CognitiveAISystems/ResearcherOS/tree/2d8dd2347a7d879a4ffec9d67a8ea1e8c3bf97d2). Действия, соответствующие `/run`, `/compact` и автоисследованию, выполнены из Codex без запуска чата настольного приложения. Библиография загружена из локальной [коллекции RIS](https://github.com/BungaBonga/agent-swarms/blob/main/literature/collection.ris) через преобразователь записей Zotero. Подключение личного аккаунта не использовалось.
+Использованы локальный Python API и CLI [ResearcherOS](https://github.com/CognitiveAISystems/ResearcherOS/tree/2d8dd2347a7d879a4ffec9d67a8ea1e8c3bf97d2).  Библиография загружена из локальной [коллекции RIS](https://github.com/BungaBonga/agent-swarms/blob/main/literature/collection.ris) через преобразователь записей Zotero. 
