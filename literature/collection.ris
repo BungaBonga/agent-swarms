@@ -1,0 +1,150 @@
+TY  - JOUR
+ID  - krapivsky2003
+TI  - Dynamics of Majority Rule in Two-State Interacting Spin Systems
+AU  - Krapivsky, P. L.
+AU  - Redner, S.
+PY  - 2003
+JO  - Physical Review Letters
+VL  - 90
+IS  - 23
+SP  - 238701
+DO  - 10.1103/PhysRevLett.90.238701
+UR  - https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.90.238701
+LA  - en
+KW  - agent swarms
+KW  - majority rule
+ER  -
+
+TY  - JOUR
+ID  - kao2014
+TI  - Decision accuracy in complex environments is often maximized by small group sizes
+AU  - Kao, Albert B.
+AU  - Couzin, Iain D.
+PY  - 2014
+JO  - Proceedings of the Royal Society B: Biological Sciences
+VL  - 281
+IS  - 1784
+SP  - 20133305
+DO  - 10.1098/rspb.2013.3305
+UR  - https://pmc.ncbi.nlm.nih.gov/articles/PMC4043084/
+LA  - en
+KW  - agent swarms
+KW  - shared information
+ER  -
+
+TY  - JOUR
+ID  - winklmayr2020
+TI  - The wisdom of stalemates: consensus and clustering as filtering mechanisms for improving collective accuracy
+AU  - Winklmayr, Claudia
+AU  - Kao, Albert B.
+AU  - Bak-Coleman, Joseph B.
+AU  - Romanczuk, Pawel
+PY  - 2020
+JO  - Proceedings of the Royal Society B: Biological Sciences
+VL  - 287
+IS  - 1938
+SP  - 20201802
+DO  - 10.1098/rspb.2020.1802
+UR  - https://pmc.ncbi.nlm.nih.gov/articles/PMC7735266/
+LA  - en
+KW  - agent swarms
+KW  - stalemate filtering
+ER  -
+
+TY  - JOUR
+ID  - talamali2021
+TI  - When less is more: Robot swarms adapt better to changes with constrained communication
+AU  - Talamali, Mohamed S.
+AU  - Saha, Arindam
+AU  - Marshall, James A. R.
+AU  - Reina, Andreagiovanni
+PY  - 2021
+JO  - Science Robotics
+VL  - 6
+IS  - 56
+SP  - eabf1416
+DO  - 10.1126/scirobotics.abf1416
+UR  - https://pubmed.ncbi.nlm.nih.gov/34321345/
+LA  - en
+KW  - agent swarms
+KW  - swarm robotics
+ER  -
+
+TY  - JOUR
+ID  - reina2024
+TI  - Speed-accuracy trade-offs in best-of-n collective decision making through heterogeneous mean-field modeling
+AU  - Reina, Andreagiovanni
+AU  - Njougouo, Thierry
+AU  - Tuci, Elio
+AU  - Carletti, Timoteo
+PY  - 2024
+JO  - Physical Review E
+VL  - 109
+IS  - 5
+SP  - 054307
+DO  - 10.1103/PhysRevE.109.054307
+UR  - https://journals.aps.org/pre/abstract/10.1103/PhysRevE.109.054307
+LA  - en
+KW  - agent swarms
+KW  - speed-accuracy trade-off
+ER  -
+
+TY  - CPAPER
+ID  - du2024
+TI  - Improving Factuality and Reasoning in Language Models through Multiagent Debate
+AU  - Du, Yilun
+AU  - Li, Shuang
+AU  - Torralba, Antonio
+AU  - Tenenbaum, Joshua B.
+AU  - Mordatch, Igor
+PY  - 2024
+T2  - Proceedings of the 41st International Conference on Machine Learning
+T3  - Proceedings of Machine Learning Research
+VL  - 235
+SP  - 11733
+EP  - 11763
+PB  - PMLR
+UR  - https://proceedings.mlr.press/v235/du24e.html
+LA  - en
+KW  - agent swarms
+KW  - multiagent debate
+ER  -
+
+TY  - CPAPER
+ID  - smit2024
+TI  - Should we be going MAD? A Look at Multi-Agent Debate Strategies for LLMs
+AU  - Smit, Andries Petrus
+AU  - Grinsztajn, Nathan
+AU  - Duckworth, Paul
+AU  - Barrett, Thomas D.
+AU  - Pretorius, Arnu
+PY  - 2024
+T2  - Proceedings of the 41st International Conference on Machine Learning
+T3  - Proceedings of Machine Learning Research
+VL  - 235
+SP  - 45883
+EP  - 45905
+PB  - PMLR
+UR  - https://proceedings.mlr.press/v235/smit24a.html
+LA  - en
+KW  - agent swarms
+KW  - multiagent debate
+ER  -
+
+TY  - CPAPER
+ID  - consensagent2025
+TI  - CONSENSAGENT: Towards Efficient and Effective Consensus in Multi-Agent LLM Interactions Through Sycophancy Mitigation
+AU  - Pitre, Priya
+AU  - Ramakrishnan, Naren
+AU  - Wang, Xuan
+PY  - 2025
+T2  - Findings of the Association for Computational Linguistics: ACL 2025
+SP  - 22112
+EP  - 22133
+PB  - Association for Computational Linguistics
+DO  - 10.18653/v1/2025.findings-acl.1141
+UR  - https://aclanthology.org/2025.findings-acl.1141/
+LA  - en
+KW  - agent swarms
+KW  - sycophancy
+ER  -
