@@ -1,18 +1,19 @@
 {
   "id": "c-3707b825",
   "board_id": "board-n-6eb54876",
-  "column_id": "running",
+  "column_id": "done",
   "title": "E3. Маскирование общего сигнала",
   "description": "Проверить, перевесит ли снижение зависимости сигналов потерю информации, если агент распознаёт общий источник.",
   "tags": [
-    "autoresearch"
+    "autoresearch",
+    "verified"
   ],
   "depends_on": [
     "c-d8f4e17c"
   ],
   "linked_node_id": null,
   "created_at": "2026-12-25T09:24:27Z",
-  "updated_at": "2026-12-25T09:24:27Z",
+  "updated_at": "2026-12-25T09:24:33Z",
   "pinned": false,
   "favorite": false,
   "owner_node_id": "n-6eb54876"
